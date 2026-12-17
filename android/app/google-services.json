@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468619243935",
+    "project_id": "abastqro-67e0c",
+    "storage_bucket": "abastqro-67e0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468619243935:android:2fc9a6e54e7f64a6814daa",
+        "android_client_info": {
+          "package_name": "mx.abastqro.abastqro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEZUuASKIJjUUx-wGeG4ptYAyBVo5j-a0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
